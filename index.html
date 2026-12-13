@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasinirina Sadli RANDRIAMITANTSOA</title>
+<meta name="description" content="Hasinirina Sadli RANDRIAMITANTSOA, étudiant en Master 1 Mathématiques Appliquées à l'ENS Toamasina, développeur web et logiciel.">
+<link rel="icon" href="Hasinirina.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<div id="intro" role="status" aria-label="Chargement du site">
+  <div class="stage">
+    <div class="photo"><img src="Hasinirina.jpg" alt="Hasinirina Sadli"></div>
+    <div class="word" aria-hidden="true"><span style="--i:0" data-l="S">S</span><span style="--i:1" data-l="A">A</span><span style="--i:2" data-l="D">D</span><span style="--i:3" data-l="L">L</span><span style="--i:4" data-l="I">I</span></div>
+  </div>
+  <div class="ld"><s></s><b id="pct">0%</b></div>
+  <button id="skip" type="button">Passer</button>
+</div>
+
+<header>
+  <nav class="wrap nav" aria-label="Navigation principale">
+    <a href="#accueil" class="brand">
+      <img src="Hasinirina.jpg" alt="" class="avatar" width="38" height="38">
+      <span class="brand-name">Hasinirina Sadli <strong>RANDRIAMITANTSOA</strong></span>
+    </a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+<section id="accueil">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero">
+      <p class="kicker reveal">Master 1 Mathématiques Appliquées, ENS Toamasina</p>
+      <h1 class="reveal">Enseignant de mathématiques, Développeur web<br>et logiciel.</h1>
+      <p class="lead reveal">Je m'appelle Hasinirina Sadli RANDRIAMITANTSOA. Je développe des logiciels de bureau avec Electron et Node.js, et des sites web en PHP et MySQL. Ma formation en mathématiques appliquées m'aide à bien structurer les données et à écrire un code fiable.</p>
+      <div class="actions reveal">
+        <a class="btn btn-primary" href="#projets">Voir mes projets <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#contact">Me contacter</a>
+      </div>
+    </div>
+
+    <div class="loisirs reveal">
+      <h2 class="small-title">Loisirs</h2>
+      <ul>
+        <li>Technologies numériques</li>
+        <li>Communication</li>
+        <li>Lecture</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section id="apropos">
+  <div class="wrap">
+    <h2 class="sec-title reveal">À propos</h2>
+    <div class="about">
+      <div class="reveal">
+        <p>Je suis étudiant en Master 1 Mathématiques Appliquées à l'École Normale Supérieure de l'Université de Toamasina. J'ai obtenu ma Licence en Mathématiques, Statistique et Informatique en 2025.</p>
+        <p>À côté de mes études, je réalise des outils pour l'ENS Toamasina : un logiciel de gestion des notes et des sites web. Sur ces projets, je m'occupe de la base de données comme de l'interface.</p>
+        <p>Je travaille avec méthode, je respecte les délais et la confidentialité des informations qui me sont confiées.</p>
+      </div>
+      <dl class="facts reveal">
+        <div class="row">
+          <dt>Formation</dt>
+          <dd>
+            <ul class="edu">
+              <li><b>Master 1 Mathématiques Appliquées</b><small>ENS, Université de Toamasina</small></li>
+              <li><b>Licence Mathématiques, Statistique et Informatique</b><small>ENS, Université de Toamasina · 2025</small></li>
+            </ul>
+          </dd>
+        </div>
+        <div class="row"><dt>Langues</dt><dd>Malgache, français, anglais</dd></div>
+        <div class="row"><dt>Ville</dt><dd>Toamasina, Madagascar</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="competences">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Compétences</h2>
+    <div class="skills">
+
+      <article class="skill major reveal">
+        <h3>Développement logiciel<span class="badge">Spécialité</span></h3>
+        <p>Applications de bureau pour Windows, Linux et macOS.</p>
+        <ul>
+          <li><b>Electron</b><span>Fenêtres, menus, communication IPC, création de l'installateur</span></li>
+          <li><b>Node.js</b><span>Logique de l'application, fichiers, modules npm</span></li>
+          <li><b>SQLite</b><span>Base de données intégrée au logiciel</span></li>
+          <li><b>JavaScript</b><span>ES6+, programmation asynchrone</span></li>
+          <li><b>Java, Python</b><span>Programmation orientée objet</span></li>
+        </ul>
+      </article>
+
+      <article class="skill major reveal">
+        <h3>Développement web<span class="badge">Spécialité</span></h3>
+        <p>Sites dynamiques, adaptés au mobile, avec une partie administration.</p>
+        <ul>
+          <li><b>HTML, CSS</b><span>Intégration, mise en page responsive</span></li>
+          <li><b>JavaScript</b><span>Interactions, formulaires</span></li>
+          <li><b>PHP</b><span>Back-end, sessions, traitement des données</span></li>
+          <li><b>MySQL</b><span>Conception de la base, requêtes SQL</span></li>
+          <li><b>Mise en ligne</b><span>Hébergement, nom de domaine</span></li>
+        </ul>
+      </article>
+
+      <article class="skill reveal">
+        <h3>Mathématiques et données</h3>
+        <div class="chips">
+          <span>Mathématiques appliquées</span><span>Statistique</span><span>Analyse de données</span>
+          <span>Modélisation</span><span>R</span><span>Python</span><span>Excel</span><span>VBA</span>
+        </div>
+      </article>
+
+      <article class="skill reveal">
+        <h3>Outils et qualités</h3>
+        <div class="chips">
+          <span>Word</span><span>Excel</span><span>Access</span><span>PowerPoint</span>
+          <span>Photoshop</span><span>Canva</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPÉRIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Expérience</h2>
+    <div class="timeline">
+      <div class="job reveal">
+        <h3>Développeur web et logiciel</h3>
+        <div class="where">École Normale Supérieure, Université de Toamasina</div>
+        <ul>
+          <li>Conception et développement du logiciel ENS Notes avec Electron, Node.js et SQLite</li>
+          <li>Développement du site web de l'ENS Toamasina en PHP et MySQL</li>
+          <li>Développement du site web de l'association ZAM.ENS.TO</li>
+          <li>Analyse des besoins, conception des bases de données, tests et mise en ligne</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <h3>Opérateur d'enrôlement biométrique</h3>
+        <div class="where">Toamasina</div>
+        <ul>
+          <li>Collecte, vérification et saisie des informations personnelles</li>
+          <li>Gestion administrative des dossiers</li>
+          <li>Respect des procédures, de la confidentialité et des délais</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets"><div class="wrap"><h2 class="sec-title reveal">Projets</h2><p class="pintro reveal">Mes deux spécialités : les <b>logiciels de bureau avec Electron</b> et les <b>sites web dynamiques</b>. Chaque projet a été pensé, développé, testé et mis en service par mes soins, de la base de données à l'interface.</p><div class="plist"><article class="proj star reveal"><div class="mock win"><div class="bar"><i></i><i></i><i></i><em>ENS Notes 1.10</em></div><div class="mb"><div class="side"><span class="on">Saisir note</span><span>Délibération</span><span>Résultats</span><span>Sauvegarde</span><span>Synchronisation</span></div><div><div class="tr th"><span>Codage</span><span>Étudiant</span><span>Note</span></div><div class="tr"><span>0001</span><span>ANDRIA Mino</span><u style="--i:0">14,50</u></div><div class="tr"><span>0002</span><span>BE Rado</span><u style="--i:1">12,25</u></div><div class="tr"><span>0003</span><span>RAKOTO Fidy</span><u style="--i:2">16,00</u></div><div class="tr"><span>0004</span><span>RASOA Hanta</span><u style="--i:3">09,75</u></div><div class="sync"><b></b>Synchronisé avec le site<s></s></div></div></div></div><div class="pinfo"><div class="ptype">Logiciel de bureau Electron · ★ Projet phare</div><h3>ENS Notes</h3><p class="pdesc">Logiciel Windows installable qui gère toute la chaîne des notes LMD de l'ENS Toamasina : maquettes, étudiants, saisie, délibérations et résultats officiels. Il fonctionne sans Internet, avec une base SQLite intégrée, et se synchronise tout seul avec le site dès qu'une connexion existe. Interface en français ou en malagasy.</p><ul class="feat"><li>Saisie et import des notes (CSV), session normale et rattrapage, contrôle de 0 à 20 ou ABS</li><li>Moteur de calcul LMD en centièmes : moyennes, crédits, compensation, décision et mention</li><li>PV de délibération, fiches individuelles A4, listes d'admis, export PDF et CSV</li><li>Synchronisation automatique toutes les 5 minutes, sauvegardes quotidiennes, historique des modifications</li><li>Comptes agents, numéro d'inscription automatique, installateur Windows (Setup.exe)</li></ul><h4>Outils utilisés</h4><ul class="tools"><li><b>Electron 37</b><span>Fenêtres, menus, IPC sécurisé (preload)</span></li><li><b>Node.js</b><span>Logique métier, fichiers, synchro</span></li><li><b>SQLite (sql.js)</b><span>Base embarquée en WebAssembly</span></li><li><b>JavaScript, HTML, CSS</b><span>Interface sans framework</span></li><li><b>electron-builder + NSIS</b><span>Création de l'installateur</span></li><li><b>node:test</b><span>Tests unitaires et bout en bout</span></li></ul><div class="plinks"><a class="btn btn-ghost btn-sm" href="#contact">Demander une démonstration <span class="arr">→</span></a></div></div></article><article class="proj star reveal"><div class="mock"><div class="bar"><i></i><i></i><i></i><em>spm-ens-toamasina.mg</em></div><div class="mb"><div class="nav-m"><span></span><span></span><span></span><span></span></div><div class="hero-m">École Normale Supérieure de Toamasina</div><div class="cards3"><div style="--i:0">Formations</div><div style="--i:1">Publications</div><div style="--i:2">Résultats</div></div></div></div><div class="pinfo"><div class="ptype">Site web · ★ Projet phare</div><h3>Site de l'ENS Toamasina</h3><p class="pdesc">Plateforme web de l'École Normale Supérieure de Toamasina : vitrine de l'établissement et vrai espace de gestion. Les étudiants et enseignants s'inscrivent, consultent cours et résultats, et l'administration pilote l'offre de formation, les notes, les paiements et les publications.</p><ul class="feat"><li>Espaces séparés : administration, enseignant et étudiant, avec sessions sécurisées</li><li>Offre de formation, parcours, maquettes et cours avec fichiers téléchargeables</li><li>Notes, résultats et décisions publiables, cartes d'étudiant, paiements</li><li>Synchronisation avec le logiciel ENS Notes, journal d'activité et sauvegardes automatiques (cron)</li><li>Publications et actualités, formulaire de contact, installateur guidé</li></ul><h4>Outils utilisés</h4><ul class="tools"><li><b>PHP</b><span>Back-end, sessions, authentification</span></li><li><b>MySQL</b><span>Conception de la base, requêtes SQL</span></li><li><b>HTML, CSS</b><span>Intégration responsive</span></li><li><b>JavaScript</b><span>Interactions et formulaires</span></li><li><b>Moteur LMD en PHP</b><span>Même calcul que le logiciel</span></li><li><b>Hébergement</b><span>Nom de domaine, mise en ligne</span></li></ul><div class="plinks"><a class="btn btn-primary btn-sm" href="https://spm-ens-toamasina.mg/" target="_blank" rel="noopener">Visiter le site <span class="arr">↗</span></a></div></div></article><article class="proj  reveal"><div class="mock"><div class="bar"><i></i><i></i><i></i><em>zamensto.infinityfreeapp.com</em></div><div class="mb"><div class="cardm"><div><p class="av"></p><b>Carte de membre</b><br>ZAMENSTO · Alaotra Mangoro</div></div><div class="evs"><div style="--i:0"><span>Nouvelle adhésion</span><b>✓</b></div><div style="--i:1"><span>Inscription événement</span><b>✓</b></div><div style="--i:2"><span>Message reçu</span><b>✓</b></div></div></div></div><div class="pinfo"><div class="ptype">Site web associatif</div><h3>ZAMENSTO</h3><p class="pdesc">Site des étudiants originaires d'Alaotra-Mangoro à l'ENS Toamasina (Zanak'Alaotra Mangoro). Il présente l'association et ses activités, gère les adhésions, les événements et les messages, avec un tableau de bord administrateur.</p><ul class="feat"><li>Adhésion en ligne et liste des membres</li><li>Carte de membre imprimable en PDF</li><li>Événements avec inscriptions, messages de contact</li><li>Espace admin protégé, limite des tentatives de connexion</li><li>Installation automatique de la base (install.php)</li></ul><h4>Outils utilisés</h4><ul class="tools"><li><b>HTML, CSS</b><span>Design responsive</span></li><li><b>JavaScript</b><span>Navigation et logique de l'interface</span></li><li><b>PHP (API)</b><span>Actions, sécurité</span></li><li><b>MySQL</b><span>Membres, événements, messages</span></li></ul><div class="plinks"><a class="btn btn-primary btn-sm" href="https://zamensto.infinityfreeapp.com/" target="_blank" rel="noopener">Visiter le site <span class="arr">↗</span></a></div></div></article></div></div></section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Contact</h2>
+    <div class="contact">
+      <div class="reveal">
+        <p class="lead">Pour un stage, un projet web ou logiciel, ou simplement un échange, vous pouvez m'écrire ou m'appeler.</p>
+        <ul class="clist">
+          <li><span>E-mail</span><a href="mailto:sadligasikara@gmail.com">sadligasikara@gmail.com</a></li>
+          <li><span>Téléphone</span><a href="tel:+261348391123">034 83 911 23</a></li>
+          <li><span>Adresse</span>Barikadimy, Toamasina, Madagascar</li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/search/results/people/?keywords=sadli%20hasinirina" target="_blank" rel="noopener">Sadli Hasinirina</a></li>
+          <li><span>Facebook</span><a href="https://www.facebook.com/sadli.nirhana" target="_blank" rel="noopener">Sadli Nirhana</a></li>
+          <li><span>Mes sites</span><a href="https://spm-ens-toamasina.mg/" target="_blank" rel="noopener">spm-ens-toamasina.mg</a></li>
+          <li><span>&nbsp;</span><a href="https://zamensto.infinityfreeapp.com/" target="_blank" rel="noopener">zamensto.infinityfreeapp.com</a></li>
+        </ul>
+      </div>
+      <form class="reveal" id="cform">
+        <label>Nom<input name="nom" required autocomplete="name"></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Envoyer <span class="arr">→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hasinirina Sadli RANDRIAMITANTSOA</span>
+    <span><a href="https://www.linkedin.com/search/results/people/?keywords=sadli%20hasinirina" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/sadli.nirhana" target="_blank" rel="noopener">Facebook</a></span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
